@@ -1,0 +1,58 @@
+/*
+  Color tokens from the Alexa Wells color theme archive.
+  Light is the default. Dark follows the visitor's system setting unless they
+  pick a theme with the toggle, which sets data-theme on <html>.
+
+  Contrast (WCAG 2.2): body text, muted text, links and buttons all pass AA
+  (4.5:1) on both background and surface in both themes. Accent and secondary
+  are decoration only; never use them for text.
+*/
+
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+  --color-background: #f7f5ef;
+  --color-surface: #eae5db;
+  --color-primary: #344d40;
+  --color-secondary: #a5b29d;
+  --color-accent: #b58b75;
+  --color-text: #303b35;
+  --color-text-muted: #536257;
+  --color-border: #d4d8ce;
+  --color-on-primary: #ffffff;
+  /* Darker border for form-like controls and the focus ring (3:1 non-text contrast) */
+  --color-control-border: #6b7a70;
+  --color-focus: #344d40;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --color-background: #1c2924;
+    --color-surface: #293a32;
+    --color-primary: #b3c2aa;
+    --color-secondary: #839b88;
+    --color-accent: #cda58e;
+    --color-text: #f2efe7;
+    --color-text-muted: #b3c2aa;
+    --color-border: #4a5d50;
+    --color-on-primary: #1c2924;
+    --color-control-border: #839b88;
+    --color-focus: #cda58e;
+  }
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+  --color-background: #1c2924;
+  --color-surface: #293a32;
+  --color-primary: #b3c2aa;
+  --color-secondary: #839b88;
+  --color-accent: #cda58e;
+  --color-text: #f2efe7;
+  --color-text-muted: #b3c2aa;
+  --color-border: #4a5d50;
+  --color-on-primary: #1c2924;
+  --color-control-border: #839b88;
+  --color-focus: #cda58e;
+}

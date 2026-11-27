@@ -1,0 +1,28 @@
+{
+  "name": "alexa-wells-psyd-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite-ssg build",
+    "preview": "vite preview",
+    "audit": "npm audit --audit-level=high"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/lato": "^5.3.0",
+    "@unhead/vue": "^2.1.19",
+    "vue": "^3.5.46",
+    "vue-router": "^5.5.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.11",
+    "axe-core": "^4.14.1",
+    "vite": "^8.4.0",
+    "vite-ssg": "^28.3.0"
+  }
+}
