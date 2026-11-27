@@ -1,6 +1,6 @@
 # dralexawells.com
 
-Vue 3 site for Alexa Wells, PsyD, PLLC. Every page is prerendered to static HTML at build time (vite-ssg), so search engines and AI assistants read the full text without running JavaScript. Hosted on Vercel; every push to `main` on GitLab deploys.
+Vue 3 site for Alexa Wells, PsyD, PLLC. Every page is prerendered to static HTML at build time (vite-ssg), so search engines and AI assistants read the full text without running JavaScript. Hosted on Vercel; every push to `main` on GitHub deploys.
 
 ## Where things live
 
@@ -39,7 +39,7 @@ Vercel builds and deploys within a minute or two of the push.
 
 ## Keeping it up to date
 
-Once a month (or when GitHub/GitLab emails a security notice):
+Once a month (or when GitHub emails a security notice):
 
 ```bash
 npm outdated       # see what's behind
