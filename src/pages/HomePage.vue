@@ -18,8 +18,9 @@ usePage({
         <h1>Therapy for individuals and couples in New York and the Flathead Valley</h1>
         <p class="lede">
           People rarely call a therapist when life is going to plan. They call in the middle of
-          something: the third IVF cycle, week six postpartum, a marriage that work has slowly eaten,
-          or a 42nd birthday that arrives with the question <em>is this really it?</em>
+          something: kids who need everything and a self that got lost somewhere around naptime,
+          the third IVF cycle, week six postpartum, a relationship that's quietly slipped
+          into the back seat, or a 42nd birthday that arrives with the question <em>is this really it?</em>
         </p>
         <div class="actions">
           <RouterLink class="btn" to="/contact">Set up a phone call</RouterLink>
@@ -43,8 +44,8 @@ usePage({
     <div class="container">
       <h2 id="who-heading">Who I work with</h2>
       <p>
-        Mostly adults in their 30s and 40s, and the couples they're in, during seasons that don't
-        fit neatly into a category. You might be holding a lot together for other people and
+        Mostly adults, and the couples they're in, during seasons that don't fit neatly into a
+        category. You might be holding a lot together for other people and
         running low yourself.
       </p>
       <div class="cards">
