@@ -94,8 +94,10 @@ usePage({
         to use this week.
       </p>
       <p>
-        I'm also not a silent nodder. Therapy can be serious work and still have room for laughing.
-        Some of the most useful moments in my office have started with a joke.
+        Sessions with me are a conversation. I ask questions, tell you what I'm noticing, and push
+        back when it helps. I'll tell you when what you're feeling makes sense, and when it's far
+        more common than you think. I also use humor. Therapy can be serious work and still have
+        room for laughing.
       </p>
       <p>
         I'm a safe and affirming therapist for LGBTQ+ and gender-nonconforming clients.
