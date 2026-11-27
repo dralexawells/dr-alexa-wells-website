@@ -114,7 +114,7 @@ usePage({
   }
 
   .portrait {
-    max-width: 20rem;
+    width: 100%;
   }
 }
 </style>

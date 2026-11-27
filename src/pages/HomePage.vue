@@ -162,7 +162,7 @@ usePage({
   }
 
   .portrait {
-    max-width: 16rem;
+    max-width: none;
   }
 }
 </style>

@@ -143,6 +143,13 @@ img {
   margin-top: 1.5rem;
 }
 
+@media (max-width: 40rem) {
+  .actions .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
 .cards {
   display: grid;
   gap: 1.25rem;
