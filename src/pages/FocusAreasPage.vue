@@ -27,6 +27,7 @@ usePage({
           <li><a href="#couples">Couples therapy</a></li>
           <li><a href="#perimenopause">Perimenopause</a></li>
           <li><a href="#transitions">Life transitions and young adults</a></li>
+          <li><a href="#parenting-teens">Parenting teenagers</a></li>
           <li><RouterLink to="/infertility-perinatal-therapy">Infertility, perinatal + parenting</RouterLink></li>
         </ul>
       </nav>
@@ -115,7 +116,22 @@ usePage({
     </div>
   </section>
 
-  <section class="section surface" aria-labelledby="fertility-link-heading">
+  <section id="parenting-teens" class="section surface" aria-labelledby="teens-heading">
+    <div class="container narrow">
+      <h2 id="teens-heading">Parenting teenagers</h2>
+      <p>
+        The kid who used to tell you everything now answers in one word. Or the fights have gotten
+        louder, and you can't tell how worried to be. Parenting a teenager can also bring up your
+        own adolescence in ways you didn't expect.
+      </p>
+      <p>
+        I work with parents, on their own or as a couple. We'll focus on staying connected while
+        your teen pulls away, and on keeping your own reactions from running the relationship.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="fertility-link-heading">
     <div class="container narrow">
       <h2 id="fertility-link-heading">Infertility, perinatal mental health and parenting</h2>
       <p>
