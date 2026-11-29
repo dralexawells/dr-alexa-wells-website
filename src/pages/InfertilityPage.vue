@@ -22,7 +22,7 @@ usePage({
       <p class="eyebrow">Specialty</p>
       <h1>Infertility, perinatal mental health and parenting</h1>
       <p class="lede">
-        This part of my practice grew out of advanced training and out of my own experience with
+        This part of my practice grew out of advanced training and my own experience with
         fertility. I know how lonely it can get, and how hard it is to explain to people who
         haven't been through it.
       </p>
