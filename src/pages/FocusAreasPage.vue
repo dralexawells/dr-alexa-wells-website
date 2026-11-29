@@ -110,8 +110,8 @@ usePage({
       </p>
       <p>
         The work here is collaborative and exploratory, with practical skills when you need them.
-        The aim is for you to feel steadier and closer to your own values, not to follow a
-        workbook.
+        The aim is for you to feel steadier and closer to your own values, not the script you were
+        handed.
       </p>
     </div>
   </section>
