@@ -77,8 +77,8 @@ usePage({
       </p>
       <p>
         Therapy gives you a place to sort out what's hormonal, what's circumstantial and what's
-        been building for longer. I work alongside your medical providers and can help you figure
-        out what to ask them.
+        been building for longer. I work alongside your medical providers and can help you
+        advocate for yourself so you get the care you need.
       </p>
     </div>
   </section>
