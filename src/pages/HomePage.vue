@@ -18,8 +18,8 @@ usePage({
         <h1>Therapy for individuals, couples, and families</h1>
         <p class="subhead">In New York and the Flathead Valley, Montana</p>
         <p class="lede">
-          People rarely call a therapist when life is going to plan. They call in the middle of
-          something:
+          People rarely call a therapist when life is going to plan. Usually something has
+          shifted:
         </p>
         <ul class="lede hero-list">
           <li>Pouring everything into your kids and losing yourself somewhere around naptime</li>
