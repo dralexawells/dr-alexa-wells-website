@@ -19,10 +19,14 @@ usePage({
         <p class="subhead">In New York and the Flathead Valley, Montana</p>
         <p class="lede">
           People rarely call a therapist when life is going to plan. They call in the middle of
-          something: kids who need everything and a self that got lost somewhere around naptime,
-          the third IVF cycle, week six postpartum, a relationship that's quietly slipped
-          into the back seat, or a 42nd birthday that arrives with the question <em>is this really it?</em>
+          something:
         </p>
+        <ul class="lede hero-list">
+          <li>Pouring everything into your kids and losing yourself somewhere around naptime</li>
+          <li>Another round of IVF</li>
+          <li>A relationship that's quietly slipped into the back seat</li>
+          <li>A birthday that arrives with the question <em>is this really it?</em></li>
+        </ul>
         <div class="actions">
           <RouterLink class="btn" to="/contact">Set up a phone call</RouterLink>
           <RouterLink class="btn btn-outline" to="/focus-areas">What I help with</RouterLink>
@@ -162,6 +166,15 @@ usePage({
   gap: 2.5rem;
   align-items: center;
   grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+}
+
+.hero-list {
+  padding-left: 1.25rem;
+  margin: -0.5rem 0 1.75rem;
+}
+
+.hero-list li {
+  margin-bottom: 0.35rem;
 }
 
 .subhead {
