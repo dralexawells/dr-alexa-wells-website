@@ -244,3 +244,10 @@ details p {
   height: clamp(12rem, 30vw, 24rem);
   object-fit: cover;
 }
+
+/* Three across on wide screens (rows of 3), 2 then 1 as space shrinks */
+@media (min-width: 60rem) {
+  .cards-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

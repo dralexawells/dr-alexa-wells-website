@@ -53,16 +53,16 @@ usePage({
         category. You might be holding a lot together for other people and
         running low yourself.
       </p>
-      <div class="cards">
+      <div class="cards cards-3">
+        <div class="card">
+          <h3>Major life transitions</h3>
+          <p>A move, a career change, a relationship ending, or a young adult stuck between who they were and who's next.</p>
+          <RouterLink to="/focus-areas#transitions">More on life transitions</RouterLink>
+        </div>
         <div class="card">
           <h3>Burnout and mental overload</h3>
           <p>When the to-do list never ends and rest stopped working a while ago.</p>
           <RouterLink to="/focus-areas#burnout">More on burnout and transitions</RouterLink>
-        </div>
-        <div class="card">
-          <h3>Infertility and fertility treatment</h3>
-          <p>Waiting, testing, hoping, and the grief that's hard to explain to people who haven't been there.</p>
-          <RouterLink to="/infertility-perinatal-therapy">More on infertility therapy</RouterLink>
         </div>
         <div class="card">
           <h3>Pregnancy, postpartum and parenting</h3>
@@ -70,9 +70,9 @@ usePage({
           <RouterLink to="/infertility-perinatal-therapy#perinatal">More on perinatal therapy</RouterLink>
         </div>
         <div class="card">
-          <h3>Couples under strain</h3>
-          <p>Distance, the same fight on repeat, or a partnership bent out of shape by fertility, kids or work.</p>
-          <RouterLink to="/focus-areas#couples">More on couples therapy</RouterLink>
+          <h3>Infertility and fertility treatment</h3>
+          <p>Waiting, testing, hoping, and the grief that's hard to explain to people who haven't been there.</p>
+          <RouterLink to="/infertility-perinatal-therapy">More on infertility therapy</RouterLink>
         </div>
         <div class="card">
           <h3>Perimenopause</h3>
@@ -80,9 +80,9 @@ usePage({
           <RouterLink to="/focus-areas#perimenopause">More on perimenopause</RouterLink>
         </div>
         <div class="card">
-          <h3>Major life transitions</h3>
-          <p>A move, a career change, a relationship ending, or a young adult stuck between who they were and who's next.</p>
-          <RouterLink to="/focus-areas#transitions">More on life transitions</RouterLink>
+          <h3>Couples under strain</h3>
+          <p>Distance, the same fight on repeat, or a partnership bent out of shape by fertility, kids or work.</p>
+          <RouterLink to="/focus-areas#couples">More on couples therapy</RouterLink>
         </div>
       </div>
     </div>
