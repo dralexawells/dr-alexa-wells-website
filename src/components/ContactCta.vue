@@ -10,7 +10,7 @@ defineProps({
     <div class="container narrow">
       <h2 id="cta-heading">{{ heading }}</h2>
       <p>
-        Text or email me and we'll set up a short call. You can ask whatever you want to know, and
+        Text or email me and we'll set up a brief consult. You can ask whatever you want to know, and
         I'll tell you honestly whether I think I'm the right person for this.
       </p>
       <div class="actions">

@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: 'Can I do telehealth from anywhere?',
-    a: 'You need to be physically located in New York or Montana at the time of each session, because those are the states where I am licensed.',
+    a: 'You need to be physically located in New York or Montana at the time of each session.',
   },
   {
     q: 'Where do in-person sessions happen?',

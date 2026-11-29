@@ -5,7 +5,7 @@ import { site } from '../site.js'
 usePage({
   title: 'Contact Dr. Alexa Wells | Schedule a Phone Consultation',
   description:
-    'Text or email Dr. Alexa Wells to set up a short phone call about individual or couples therapy in New York or Montana. (516) 776-0086.',
+    'Text or email Dr. Alexa Wells to set up a brief consult about individual or couples therapy in New York or Montana. (516) 776-0086.',
   path: '/contact',
   jsonLd: [breadcrumb([{ name: 'Contact', path: '/contact' }])],
 })
@@ -17,8 +17,7 @@ usePage({
       <p class="eyebrow">Contact</p>
       <h1>Get in touch</h1>
       <p class="lede">
-        Text or email me and we'll find a time for a short phone call. Ask me anything you want to
-        know before committing.
+        Text or email me and we'll find a time for a brief consult.
       </p>
 
       <dl class="contact-list">
