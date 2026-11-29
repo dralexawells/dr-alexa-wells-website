@@ -28,13 +28,13 @@ usePage({
         </div>
       </div>
       <img
-        class="portrait"
-        src="/images/alexa-wells-800.jpg"
-        srcset="/images/alexa-wells-480.jpg 480w, /images/alexa-wells-800.jpg 800w"
-        sizes="(max-width: 52rem) 90vw, 26rem"
-        width="800"
-        height="1200"
-        alt="Dr. Alexa Wells, smiling, outdoors"
+        class="hero-photo"
+        src="/images/winding-road-757.jpg"
+        srcset="/images/winding-road-480.jpg 480w, /images/winding-road-757.jpg 757w"
+        sizes="(max-width: 52rem) 100vw, 26rem"
+        width="757"
+        height="1350"
+        alt=""
         fetchpriority="high"
       />
     </div>
@@ -106,6 +106,20 @@ usePage({
     </div>
   </section>
 
+  <div class="photo-band">
+    <img
+      src="/images/coastline-1333.jpg"
+      srcset="/images/coastline-800.jpg 800w, /images/coastline-1333.jpg 1333w"
+      sizes="100vw"
+      width="1333"
+      height="2000"
+      alt=""
+      loading="lazy"
+      decoding="async"
+      class="band-coast"
+    />
+  </div>
+
   <section class="section surface" aria-labelledby="where-heading">
     <div class="container">
       <h2 id="where-heading">Where I see clients</h2>
@@ -149,7 +163,7 @@ usePage({
   grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
 }
 
-.portrait {
+.hero-photo {
   border-radius: 200px 200px 12px 12px;
   border: 1px solid var(--color-border);
   width: 100%;
@@ -158,12 +172,16 @@ usePage({
   object-position: center 20%;
 }
 
+.band-coast {
+  object-position: center 55%;
+}
+
 @media (max-width: 52rem) {
   .hero-grid {
     grid-template-columns: 1fr;
   }
 
-  .portrait {
+  .hero-photo {
     max-width: none;
   }
 }

@@ -236,3 +236,11 @@ details p {
     scroll-behavior: auto !important;
   }
 }
+
+/* Full-width decorative photo between sections */
+.photo-band img {
+  display: block;
+  width: 100%;
+  height: clamp(12rem, 30vw, 24rem);
+  object-fit: cover;
+}

@@ -82,6 +82,19 @@ usePage({
     </div>
   </section>
 
+  <div class="photo-band">
+    <img
+      src="/images/mountain-valley-1600.jpg"
+      srcset="/images/mountain-valley-800.jpg 800w, /images/mountain-valley-1600.jpg 1600w"
+      sizes="100vw"
+      width="1600"
+      height="1067"
+      alt=""
+      loading="lazy"
+      decoding="async"
+    />
+  </div>
+
   <section id="transitions" class="section" aria-labelledby="transitions-heading">
     <div class="container narrow">
       <h2 id="transitions-heading">Life transitions and young adults</h2>
