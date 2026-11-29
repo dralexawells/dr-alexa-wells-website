@@ -94,10 +94,10 @@ usePage({
       <hr class="rule" />
       <p>
         I offer a compassionate, safe space where difficult emotions can be explored, understood
-        and managed with care. My approach is integrative and tailored to you. I draw from
-        psychodynamic therapy, because the patterns that keep showing up usually have a
-        history, and from Acceptance and Commitment Therapy (ACT) and solution-focused,
-        strengths-based tools when you need something to use this week.
+        and managed with care. My approach is integrative and tailored to you. A psychodynamic
+        frame helps us understand where your patterns come from. Acceptance and Commitment Therapy
+        (ACT) and solution-focused, strengths-based approaches offer practical skills you can apply
+        between sessions.
       </p>
       <p>
         Sessions with me are a conversation. I ask questions, tell you what I'm noticing, and push
