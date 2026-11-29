@@ -93,10 +93,11 @@ usePage({
       <h2 id="approach-heading">How I work</h2>
       <hr class="rule" />
       <p>
-        My approach is integrative. Psychodynamic and relational work sits at the center, because
-        the patterns that keep tripping us up usually have a history. I bring in Acceptance and
-        Commitment Therapy (ACT) and solution-focused, strengths-based tools when you need something
-        to use this week.
+        I offer a compassionate, safe space where difficult emotions can be explored, understood
+        and managed with care. My approach is integrative and tailored to you. I draw from
+        psychodynamic therapy, because the patterns that keep showing up usually have a
+        history, and from Acceptance and Commitment Therapy (ACT) and solution-focused,
+        strengths-based tools when you need something to use this week.
       </p>
       <p>
         Sessions with me are a conversation. I ask questions, tell you what I'm noticing, and push
