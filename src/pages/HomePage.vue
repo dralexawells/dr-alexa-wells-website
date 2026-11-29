@@ -29,11 +29,11 @@ usePage({
       </div>
       <img
         class="hero-photo"
-        src="/images/winding-road-757.jpg"
-        srcset="/images/winding-road-480.jpg 480w, /images/winding-road-757.jpg 757w"
+        src="/images/glacier-lake-900.jpg"
+        srcset="/images/glacier-lake-500.jpg 500w, /images/glacier-lake-900.jpg 900w"
         sizes="(max-width: 52rem) 100vw, 26rem"
-        width="757"
-        height="1350"
+        width="900"
+        height="900"
         alt=""
         fetchpriority="high"
       />
@@ -164,12 +164,11 @@ usePage({
 }
 
 .hero-photo {
-  border-radius: 200px 200px 12px 12px;
+  border-radius: 12px;
   border: 1px solid var(--color-border);
   width: 100%;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
-  object-position: center 20%;
 }
 
 .band-coast {

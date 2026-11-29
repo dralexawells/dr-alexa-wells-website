@@ -83,9 +83,9 @@ function onKeydown(e) {
 }
 
 .brand-name {
-  font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: 1.7rem;
-  font-weight: 600;
+  font-family: 'DM Serif Display', Georgia, serif;
+  font-weight: 400;
+  font-size: 1.5rem;
 }
 
 .brand-sub {
