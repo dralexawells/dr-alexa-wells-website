@@ -4,7 +4,7 @@ const year = new Date().getFullYear()
 </script>
 
 <template>
-  <footer class="site-footer">
+  <footer class="site-footer theme-dark">
     <div class="container cols">
       <div>
         <h2 class="footer-heading">{{ site.name }}</h2>
@@ -49,7 +49,8 @@ const year = new Date().getFullYear()
 <style scoped>
 .site-footer {
   margin-top: 0;
-  background: var(--color-surface);
+  background: var(--color-background);
+  color: var(--color-text);
   border-top: 1px solid var(--color-border);
   padding: 3rem 0 1rem;
   font-size: 1rem;

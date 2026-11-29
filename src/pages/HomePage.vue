@@ -15,7 +15,8 @@ usePage({
     <div class="container hero-grid">
       <div>
         <p class="eyebrow">Alexa Wells, PsyD · Licensed Psychologist</p>
-        <h1>Therapy for individuals and couples in New York and the Flathead Valley</h1>
+        <h1>Therapy for individuals, couples, and families</h1>
+        <p class="subhead">In New York and the Flathead Valley, Montana</p>
         <p class="lede">
           People rarely call a therapist when life is going to plan. They call in the middle of
           something: kids who need everything and a self that got lost somewhere around naptime,
@@ -161,6 +162,13 @@ usePage({
   gap: 2.5rem;
   align-items: center;
   grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+}
+
+.subhead {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin: -0.25rem 0 1.25rem;
 }
 
 .hero-photo {

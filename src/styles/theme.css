@@ -42,7 +42,9 @@
   }
 }
 
-[data-theme='dark'] {
+/* .theme-dark keeps a region (the footer) dark in either theme */
+[data-theme='dark'],
+.theme-dark {
   color-scheme: dark;
   --color-background: #1c2924;
   --color-surface: #293a32;
