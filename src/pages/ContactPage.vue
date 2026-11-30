@@ -57,8 +57,8 @@ usePage({
         check: do you feel comfortable, and does the way I work make sense to you?
       </p>
       <p>
-        Tell me when something isn't working, in the first session or the fiftieth. I'd rather
-        know.
+        If something isn't feeling right, whether it's our first session or our fiftieth, please
+        tell me. Your feedback helps me support you better, so you get the care you deserve.
       </p>
     </div>
   </section>
