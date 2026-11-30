@@ -67,7 +67,7 @@ usePage({
         <div class="card">
           <h3>Pregnancy, postpartum and parenting</h3>
           <p>Perinatal anxiety and depression, a hard birth, a toddler who finds every button you have, or a teenager you can't seem to reach.</p>
-          <RouterLink to="/focus-areas#perinatal">More on perinatal therapy</RouterLink>
+          <RouterLink to="/focus-areas#perinatal">More on pregnancy, postpartum and parenting</RouterLink>
         </div>
         <div class="card">
           <h3>Infertility and fertility treatment</h3>
