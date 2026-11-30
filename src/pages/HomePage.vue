@@ -89,41 +89,40 @@ usePage({
   </section>
 
   <section class="section" aria-labelledby="approach-heading">
-    <div class="container narrow">
-      <h2 id="approach-heading">How I work</h2>
-      <hr class="rule" />
-      <p>
-        I offer a compassionate, safe space where difficult emotions can be explored, understood
-        and managed with care. My approach is integrative and tailored to you. A psychodynamic
-        frame helps us understand where your patterns come from. Acceptance and Commitment Therapy
-        (ACT) and solution-focused, strengths-based approaches offer practical skills you can apply
-        between sessions.
-      </p>
-      <p>
-        Sessions with me are a conversation. I ask questions, tell you what I'm noticing, and push
-        back when it helps. I'll tell you when what you're feeling makes sense, and when it's far
-        more common than you think. And definitely expect some humor along the way.
-      </p>
-      <p>
-        I'm a safe and affirming therapist for LGBTQ+ and gender-nonconforming clients.
-      </p>
-      <p><RouterLink to="/about">Read more about my background</RouterLink></p>
+    <div class="container hero-grid">
+      <div>
+        <h2 id="approach-heading">How I work</h2>
+        <hr class="rule" />
+        <p>
+          I offer a compassionate, safe space where difficult emotions can be explored, understood
+          and managed with care. My approach is integrative and tailored to you. A psychodynamic
+          frame helps us understand where your patterns come from. Acceptance and Commitment Therapy
+          (ACT) and solution-focused, strengths-based approaches offer practical skills you can apply
+          between sessions.
+        </p>
+        <p>
+          Sessions with me are a conversation. I ask questions, tell you what I'm noticing, and push
+          back when it helps. I'll tell you when what you're feeling makes sense, and when it's far
+          more common than you think. And definitely expect some humor along the way.
+        </p>
+        <p>
+          I'm a safe and affirming therapist for LGBTQ+ and gender-nonconforming clients.
+        </p>
+        <p><RouterLink to="/about">Read more about my background</RouterLink></p>
+      </div>
+      <img
+        class="hero-photo photo-coast"
+        src="/images/coastline-800.jpg"
+        srcset="/images/coastline-800.jpg 800w, /images/coastline-1333.jpg 1333w"
+        sizes="(max-width: 52rem) 100vw, 26rem"
+        width="1333"
+        height="2000"
+        alt=""
+        loading="lazy"
+        decoding="async"
+      />
     </div>
   </section>
-
-  <div class="photo-band">
-    <img
-      src="/images/coastline-1333.jpg"
-      srcset="/images/coastline-800.jpg 800w, /images/coastline-1333.jpg 1333w"
-      sizes="100vw"
-      width="1333"
-      height="2000"
-      alt=""
-      loading="lazy"
-      decoding="async"
-      class="band-coast"
-    />
-  </div>
 
   <section class="section surface" aria-labelledby="where-heading">
     <div class="container">
@@ -192,7 +191,7 @@ usePage({
   object-fit: cover;
 }
 
-.band-coast {
+.photo-coast {
   object-position: center 55%;
 }
 
