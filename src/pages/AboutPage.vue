@@ -18,23 +18,21 @@ usePage({
         <p class="eyebrow">About</p>
         <h1>Dr. Alexa Wells</h1>
         <p class="lede">
-          I'm a licensed psychologist in New York and Montana. I see individuals and couples by
+          I'm a licensed psychologist in New York and Montana, and I've worked alongside people at
+          many different stages and circumstances of life. I see individuals and couples by
           telehealth in both states, and in person in Whitefish.
         </p>
         <p>
-          I've worked in inpatient and outpatient hospital units, VA hospitals, college counseling
-          centers, community mental health clinics and forensic settings. That range taught me
-          how differently distress shows up depending on where someone is standing when it hits.
+          My background includes work in inpatient and outpatient hospital settings, college
+          counseling centers, Veterans Affairs hospitals, forensic settings and community mental
+          health clinics. I completed my postdoctoral training at a college counseling center,
+          supporting undergraduate and graduate students through stress, identity development,
+          relationships and major life transitions.
         </p>
         <p>
-          My postdoctoral training was at a college counseling center, working with undergraduate
-          and graduate students through stress, identity questions, relationships and transitions.
-          Today I also supervise clinicians at a nonprofit mental health clinic, which keeps me
-          honest about my own work.
-        </p>
-        <p>
-          My interest in infertility and perinatal mental health comes from advanced training and
-          from my own life. I know the waiting rooms.
+          I also have advanced training in perinatal mental health and psychodynamic psychotherapy.
+          That lets me attend to present-day challenges and to the deeper patterns that shape how we
+          relate to ourselves and others.
         </p>
       </div>
       <img
