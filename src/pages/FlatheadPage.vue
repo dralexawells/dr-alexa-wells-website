@@ -60,7 +60,7 @@ usePage({
         same problems came along in the car.
       </p>
       <p>
-        Psychologists with specialized perinatal and couples training are hard to find in a rural
+        Psychologists with perinatal and couples training are hard to find in a rural
         area. You shouldn't have to drive to Missoula for it.
       </p>
     </div>

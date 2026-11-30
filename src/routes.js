@@ -2,11 +2,6 @@ export const routes = [
   { path: '/', name: 'home', component: () => import('./pages/HomePage.vue') },
   { path: '/about', name: 'about', component: () => import('./pages/AboutPage.vue') },
   { path: '/focus-areas', name: 'focus-areas', component: () => import('./pages/FocusAreasPage.vue') },
-  {
-    path: '/infertility-perinatal-therapy',
-    name: 'infertility',
-    component: () => import('./pages/InfertilityPage.vue'),
-  },
   { path: '/services-fees', name: 'services', component: () => import('./pages/ServicesPage.vue') },
   {
     path: '/therapist-new-york-city',

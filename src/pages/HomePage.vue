@@ -67,12 +67,12 @@ usePage({
         <div class="card">
           <h3>Pregnancy, postpartum and parenting</h3>
           <p>Perinatal anxiety and depression, a hard birth, a toddler who finds every button you have, or a teenager you can't seem to reach.</p>
-          <RouterLink to="/infertility-perinatal-therapy#perinatal">More on perinatal therapy</RouterLink>
+          <RouterLink to="/focus-areas#perinatal">More on perinatal therapy</RouterLink>
         </div>
         <div class="card">
           <h3>Infertility and fertility treatment</h3>
           <p>Waiting, testing, hoping, and the grief that's hard to explain to people who haven't been there.</p>
-          <RouterLink to="/infertility-perinatal-therapy">More on infertility therapy</RouterLink>
+          <RouterLink to="/focus-areas#infertility">More on infertility therapy</RouterLink>
         </div>
         <div class="card">
           <h3>Perimenopause</h3>

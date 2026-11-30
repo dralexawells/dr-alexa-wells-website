@@ -24,12 +24,6 @@ const year = new Date().getFullYear()
           <li><RouterLink to="/therapist-new-york-city">Therapy in New York City and New York State</RouterLink></li>
           <li><RouterLink to="/therapist-whitefish-flathead-valley">Therapy in Whitefish and the Flathead Valley</RouterLink></li>
         </ul>
-        <h2 class="footer-heading">Specialties</h2>
-        <ul>
-          <li><RouterLink to="/infertility-perinatal-therapy">Infertility, perinatal + parenting</RouterLink></li>
-          <li><RouterLink to="/focus-areas#couples">Couples therapy</RouterLink></li>
-          <li><RouterLink to="/focus-areas#burnout">Burnout and life transitions</RouterLink></li>
-        </ul>
       </div>
 
       <div>

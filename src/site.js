@@ -28,7 +28,6 @@ export const pages = [
   { path: '/', priority: '1.0' },
   { path: '/about', priority: '0.9' },
   { path: '/focus-areas', priority: '0.9' },
-  { path: '/infertility-perinatal-therapy', priority: '0.9' },
   { path: '/services-fees', priority: '0.8' },
   { path: '/therapist-new-york-city', priority: '0.9' },
   { path: '/therapist-whitefish-flathead-valley', priority: '0.9' },

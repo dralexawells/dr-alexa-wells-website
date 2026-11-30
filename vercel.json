@@ -9,7 +9,8 @@
   "redirects": [
     { "source": "/home", "destination": "/", "permanent": true },
     { "source": "/services", "destination": "/services-fees", "permanent": true },
-    { "source": "/fees", "destination": "/services-fees", "permanent": true }
+    { "source": "/fees", "destination": "/services-fees", "permanent": true },
+    { "source": "/infertility-perinatal-therapy", "destination": "/focus-areas#infertility", "permanent": true }
   ],
   "headers": [
     {

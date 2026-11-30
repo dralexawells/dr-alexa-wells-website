@@ -87,7 +87,6 @@ export const practiceSchema = {
   email: site.email,
   founder: { '@id': `${site.url}/#alexa-wells` },
   employee: { '@id': `${site.url}/#alexa-wells` },
-  medicalSpecialty: 'Psychiatric',
   address: {
     '@type': 'PostalAddress',
     addressLocality: site.office.locality,
