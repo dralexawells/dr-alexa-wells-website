@@ -102,7 +102,7 @@ usePage({
       <p>
         Sessions with me are a conversation. I ask questions, tell you what I'm noticing, and push
         back when it helps. I'll tell you when what you're feeling makes sense, and when it's far
-        more common than you think. Expect some humor along the way.
+        more common than you think. And definitely expect some humor along the way.
       </p>
       <p>
         I'm a safe and affirming therapist for LGBTQ+ and gender-nonconforming clients.
