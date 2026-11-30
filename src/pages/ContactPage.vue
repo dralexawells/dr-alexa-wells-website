@@ -5,7 +5,7 @@ import { site } from '../site.js'
 usePage({
   title: 'Contact Dr. Alexa Wells | Schedule a Phone Consultation',
   description:
-    'Text or email Dr. Alexa Wells to set up a brief consult about individual or couples therapy in New York or Montana. (516) 776-0086.',
+    'Text or email Dr. Alexa Wells to set up a brief consult about individual, couples or family therapy in New York or Montana. (516) 776-0086.',
   path: '/contact',
   jsonLd: [breadcrumb([{ name: 'Contact', path: '/contact' }])],
 })
@@ -41,7 +41,7 @@ usePage({
       <div class="notice">
         <p>
           Please keep your first message short: your name, the best way to reach you, and whether
-          you're looking for individual or couples therapy. Email and text aren't fully private, so
+          you're looking for individual, couples or family therapy. Email and text aren't fully private, so
           save the details for our call.
         </p>
       </div>
