@@ -76,8 +76,6 @@ usePage({
         </li>
         <li>Master's degree in Forensic Psychology, John Jay College of Criminal Justice</li>
         <li>Bachelor's degree, New York University</li>
-        <li>Advanced training in perinatal mental health</li>
-        <li>Advanced training in psychodynamic psychotherapy</li>
         <li>Licensed psychologist in New York and Montana</li>
       </ul>
 
